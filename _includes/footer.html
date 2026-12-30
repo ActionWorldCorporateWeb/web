@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="container footer-top">
+    {% for d in site.delegations %}
+    <div class="delegation">
+      <h4>{{ d.name }}</h4>
+      <p>Teléfono: <a href="tel:{{ d.phone | remove: ' ' }}">{{ d.phone }}</a></p>
+      <p><a href="mailto:{{ d.email }}">{{ d.email }}</a></p>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. Todos los derechos reservados.</p>
+      {% include social.html %}
+    </div>
+  </div>
+</footer>

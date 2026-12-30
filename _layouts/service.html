@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign svc = site.data.servicios | where: "id", page.service_id | first %}
+<article class="service">
+  <div class="service-hero" style="background-image: url('{{ svc.image | relative_url }}')">
+    <h1>{{ page.title }}</h1>
+  </div>
+  <p class="lead">{{ svc.summary }}</p>
+  {{ content }}
+  <p><a class="back" href="{{ '/' | relative_url }}">← Volver al inicio</a></p>
+</article>

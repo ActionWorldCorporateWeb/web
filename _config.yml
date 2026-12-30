@@ -1,0 +1,43 @@
+title: ActionWorldCorporate
+description: Soluciones corporativas con impacto global.
+lang: es
+# Sitio de proyecto de GitHub Pages: https://actionworldcorporateweb.github.io/web/
+url: "https://actionworldcorporateweb.github.io"
+baseurl: "/web"
+
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+nav:
+  - title: Team
+    children:
+      - { title: Sobre nosotros, url: /sobre-nosotros/ }
+      - { title: Equipo humano, url: /equipo-humano/ }
+  - title: Servicios
+    children:
+      - { title: Action World Events, url: /servicios/events/ }
+      - { title: Action World Services, url: /servicios/services/ }
+      - { title: Action World Sports, url: /servicios/sports/ }
+      - { title: Action World Control y Seguridad, url: /servicios/control-seguridad/ }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+
+contact:
+  email: contacto@example.com
+  address: Calle Ejemplo, 1, 28000 Madrid
+  phone: "+34 600 000 000"
+
+delegations:
+  - { name: Delegación central (Madrid), phone: "+34 600 000 000", email: contacto@example.com }
+  - { name: Delegación sur (Cádiz), phone: "+34 600 000 001", email: sur@example.com }
+
+social:
+  - { name: Twitter, url: "https://twitter.com/", icon: x }
+  - { name: Facebook, url: "https://facebook.com/", icon: facebook }
+  - { name: Instagram, url: "https://instagram.com/", icon: instagram }

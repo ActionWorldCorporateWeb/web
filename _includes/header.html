@@ -1,0 +1,33 @@
+<header class="site-header">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/logo.png' | relative_url }}" alt="{{ site.title }}" width="720" height="482"></a>
+      <div class="topbar-right">
+        <ul class="info">
+          <li><small>Enviar email</small><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+          <li><small>Dirección</small><span>{{ site.contact.address }}</span></li>
+          <li class="info-phone"><small>Teléfono</small><a href="tel:{{ site.contact.phone | remove: ' ' }}">{{ site.contact.phone }}</a></li>
+        </ul>
+        {% include social.html %}
+      </div>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="navbar" id="main-nav">
+    <div class="container navbar-inner">
+      <nav>
+        {% for item in site.nav %}
+          <div class="dropdown">
+            <span class="dropdown-title" tabindex="0">{{ item.title }}</span>
+            <div class="dropdown-menu">
+              {% for child in item.children %}
+                <a href="{{ child.url | relative_url }}"{% if page.url == child.url %} class="active"{% endif %}>{{ child.title }}</a>
+              {% endfor %}
+            </div>
+          </div>
+        {% endfor %}
+      </nav>
+      <a class="phone" href="tel:{{ site.contact.phone | remove: ' ' }}">Atención personalizada <strong>{{ site.contact.phone }}</strong></a>
+    </div>
+  </div>
+</header>

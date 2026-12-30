@@ -1,0 +1,19 @@
+<section class="carousel" aria-roledescription="carrusel" aria-label="Servicios del grupo">
+  <div class="slides">
+    {% for s in site.data.servicios %}
+    <div class="slide{% if forloop.first %} active{% endif %}" style="background-image: url('{{ s.image | relative_url }}')">
+      <div class="slide-text">
+        <h2>{{ s.title }}</h2>
+        <p>{{ s.summary }}</p>
+        <a class="button" href="{{ s.url | relative_url }}">Ver servicio</a>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  <button class="nav prev" aria-label="Anterior">&#8249;</button>
+  <button class="nav next" aria-label="Siguiente">&#8250;</button>
+  <div class="dots">
+    {% for s in site.data.servicios %}<button aria-label="{{ s.title }}"{% if forloop.first %} class="active"{% endif %}></button>{% endfor %}
+  </div>
+</section>
+<script src="{{ '/assets/js/carousel.js' | relative_url }}" defer></script>
