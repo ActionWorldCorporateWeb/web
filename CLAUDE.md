@@ -70,7 +70,7 @@ Son imágenes genéricas de stock: sustituirlas por fotos propias del grupo cuan
 ## Marca y diseño
 
 - Logo: `assets/img/logo.png` (derivado de `../recursos/logo2.png`, recortado sin marco blanco y reducido). El briefing indica preferir originales vectoriales (AI/SVG/PDF) y PNG con fondo transparente: existe `../recursos/logo.pdf`, usarlo si se necesita una versión vectorial.
-- Colores: acento rojo `#e53622`, cabecera clara, barra de menú y pie oscuros `#12151c`. El logo tiene fondo negro y detalles dorados/plateados; se probó una cabecera negra con acento dorado y se descartó por ahora.
+- Colores: cabecera negra (`#000`) para fundir el logo, que tiene fondo negro (el logo lleva un degradado interior en los bordes que lo integra); acento dorado `#f2a900` (`#a87000` para texto sobre fondo claro); barra de menú y pie oscuros `#0e0f12`.
 - Tipografía Rajdhani (Google Fonts). Títulos en mayúsculas con línea de acento. Diseño moderno, limpio y responsive; impacto visual desde la primera pantalla.
 - No hay manual de marca (colores y tipografías son elección nuestra).
 

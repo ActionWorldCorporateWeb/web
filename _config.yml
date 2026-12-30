@@ -29,12 +29,12 @@ exclude:
   - vendor
 
 contact:
-  email: contacto@example.com
+  email: contact@actionworldcorporate.com
   address: Calle Ejemplo, 1, 28000 Madrid
   phone: "+34 600 000 000"
 
 delegations:
-  - { name: Delegación central (Madrid), phone: "+34 600 000 000", email: contacto@example.com }
+  - { name: Delegación central (Madrid), phone: "+34 600 000 000", email: contact@actionworldcorporate.com }
   - { name: Delegación sur (Cádiz), phone: "+34 600 000 001", email: sur@example.com }
 
 social:
