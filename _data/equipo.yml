@@ -1,0 +1,12 @@
+# Para añadir a alguien: copiar un bloque. `photo` es opcional (ruta bajo /assets/img/equipo/).
+# Si falta `role` o `phone`, se muestra un marcador de posición.
+- name: Alberto
+  email: alberto@actionworldcorporate.com
+  role:
+  phone:
+  photo:
+- name: Diego
+  email: diego@actionworldcorporate.com
+  role:
+  phone:
+  photo:

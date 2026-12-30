@@ -134,3 +134,16 @@ h1::after { content: ""; display: block; width: 64px; height: 4px; background: v
   .slide-text { padding-bottom: 64px; }
   .carousel .nav { width: 36px; height: 36px; }
 }
+
+/* Equipo humano */
+.team-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.member { text-align: center; padding: 32px 20px; background: var(--soft); border-radius: 4px; border-bottom: 4px solid transparent; transition: .25s; }
+.member:hover { background: #fff; box-shadow: 0 16px 36px rgba(0,0,0,.1); border-color: var(--accent); transform: translateY(-4px); }
+.member-photo { display: grid; place-items: center; width: 140px; height: 140px; margin: 0 auto 16px; border-radius: 50%; object-fit: cover; }
+.member-photo.placeholder { background: var(--dark); color: var(--accent); border: 3px solid var(--accent); font-size: 3.4rem; font-weight: 700; text-transform: uppercase; }
+.member h3 { margin: 0; font-size: 1.6rem; text-transform: uppercase; letter-spacing: .04em; }
+.member-role { margin: 4px 0 12px; font-weight: 600; color: var(--accent-ink); text-transform: uppercase; letter-spacing: .05em; font-size: .95rem; }
+.member-contact li { margin: 2px 0; overflow-wrap: anywhere; }
+.member-contact a:hover { color: var(--accent-ink); }
+.pending { color: var(--muted); font-style: italic; font-weight: 500; }
+.lead-wide { max-width: 760px; color: var(--fg); font-size: 1.3rem; margin-top: 8px; }
