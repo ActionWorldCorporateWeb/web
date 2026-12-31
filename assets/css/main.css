@@ -76,10 +76,11 @@ h1::after { content: ""; display: block; width: 64px; height: 4px; background: v
 
 /* Carrusel */
 .carousel { position: relative; margin: -56px calc(50% - 50vw) 0; height: calc(100vh - var(--header-h, 150px)); height: calc(100svh - var(--header-h, 150px)); min-height: 360px; overflow: hidden; background: var(--dark); }
-.slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transition: opacity .8s; display: flex; align-items: flex-end; }
+.slide { position: absolute; inset: 0; opacity: 0; transition: opacity .8s; display: flex; align-items: flex-end; }
 .slide.active { opacity: 1; z-index: 1; }
-.slide::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,12,18,.85), rgba(10,12,18,.15) 70%); }
-.slide-text { position: relative; color: #fff; max-width: 1140px; width: 100%; margin: 0 auto; padding: 0 16px 72px; }
+.slide-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.slide::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(to top, rgba(10,12,18,.85), rgba(10,12,18,.15) 70%); }
+.slide-text { position: relative; z-index: 2; color: #fff; max-width: 1140px; width: 100%; margin: 0 auto; padding: 0 16px 72px; }
 .slide-text h2 { margin: 0 0 8px; font-size: clamp(1.8rem, 5vw, 3rem); text-transform: uppercase; letter-spacing: .04em; line-height: 1.1; }
 .slide-text p { max-width: 560px; margin: 0 0 20px; font-size: 1.2rem; }
 .button { display: inline-block; background: var(--accent); color: #000; padding: 10px 24px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; border-radius: 2px; transition: .2s; }
@@ -94,9 +95,10 @@ h1::after { content: ""; display: block; width: 64px; height: 4px; background: v
 .team { padding-top: 56px; }
 
 /* Página de servicio */
-.service-hero { display: flex; align-items: flex-end; min-height: 280px; margin-bottom: 24px; padding: 32px; background-size: cover; background-position: center; border-radius: 4px; position: relative; overflow: hidden; }
-.service-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,12,18,.8), rgba(10,12,18,.1)); }
-.service-hero h1 { position: relative; color: #fff; margin: 0; }
+.service-hero { display: flex; align-items: flex-end; min-height: 280px; margin-bottom: 24px; padding: 32px; border-radius: 4px; position: relative; overflow: hidden; }
+.service-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.service-hero::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(to top, rgba(10,12,18,.8), rgba(10,12,18,.1)); }
+.service-hero h1 { position: relative; z-index: 2; color: #fff; margin: 0; }
 .back { color: var(--accent-ink); font-weight: 600; }
 
 /* Botón de menú y teléfono en la franja superior: solo móvil */

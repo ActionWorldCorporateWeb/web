@@ -1,7 +1,8 @@
 <section class="carousel" aria-roledescription="carrusel" aria-label="Servicios del grupo">
   <div class="slides">
     {% for s in site.data.servicios %}
-    <div class="slide{% if forloop.first %} active{% endif %}" style="background-image: url('{{ s.image | relative_url }}')">
+    <div class="slide{% if forloop.first %} active{% endif %}">
+      {% include responsive-img.html base=s.image alt="" eager=forloop.first class="slide-img" %}
       <div class="slide-text">
         <h2>{{ s.title }}</h2>
         <p>{{ s.summary }}</p>

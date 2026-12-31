@@ -50,7 +50,7 @@ Servicios (menú desplegable)
 - `_config.yml`: `nav` (menú con `children`), `contact`, `delegations`, `social`. Todo dato de contacto o de menú se cambia aquí, no en los includes.
 - `_layouts/default.html` (esqueleto) y `page.html` (título + contenido).
 - `_includes/`: `header.html` (franja superior con logo, email, dirección y redes; barra de menú con teléfono), `footer.html` (delegaciones + copyright), `social.html`.
-- `assets/css/style.css`: único CSS, variables en `:root`. Sin frameworks ni JS.
+- `assets/css/main.css`: único CSS, variables en `:root`. Sin frameworks ni JS.
 - Páginas nuevas: `.md` con front matter `layout: page`, `title` y `permalink` con barra final. Añadirlas a `nav` en `_config.yml`.
 - Las páginas de empresas, cuando sean varias, conviene agruparlas en una carpeta `servicios/`.
 

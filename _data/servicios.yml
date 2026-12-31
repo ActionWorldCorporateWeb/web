@@ -1,20 +1,20 @@
 - id: events
   title: Action World Events
   url: /servicios/events/
-  image: /assets/img/servicios/events.jpg
+  image: /assets/img/servicios/events
   summary: Producción y organización de eventos musicales y deportivos.
 - id: services
   title: Action World Services
   url: /servicios/services/
-  image: /assets/img/servicios/services.jpg
+  image: /assets/img/servicios/services
   summary: Servicios integrales de limpieza, conserjería y mantenimiento a gran escala para empresas y administraciones de fincas.
 - id: sports
   title: Action World Sports
   url: /servicios/sports/
-  image: /assets/img/servicios/sports.jpg
+  image: /assets/img/servicios/sports
   summary: Gestión deportiva, esponsorización y organización de eventos deportivos.
 - id: control-seguridad
   title: Action World Control y Seguridad
   url: /servicios/control-seguridad/
-  image: /assets/img/servicios/control-seguridad.jpg
+  image: /assets/img/servicios/control-seguridad
   summary: Controladores, azafatas y personal auxiliar para eventos, y servicios de vigilancia y seguridad.

@@ -1,0 +1,8 @@
+{%- comment -%}
+  Imagen WebP responsive de servicio. Parámetros: base (ruta sin sufijo ni extensión), alt, eager (true = prioridad alta, sin lazy), class.
+{%- endcomment -%}
+<img class="{{ include.class }}"
+     src="{{ include.base | append: '-1280.webp' | relative_url }}"
+     srcset="{{ include.base | append: '-640.webp' | relative_url }} 640w, {{ include.base | append: '-1280.webp' | relative_url }} 1280w, {{ include.base | append: '-1920.webp' | relative_url }} 1920w"
+     sizes="100vw" width="1920" height="1280" alt="{{ include.alt }}"
+     {%- if include.eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async" fetchpriority="low"{% endif %}>

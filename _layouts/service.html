@@ -3,7 +3,8 @@ layout: default
 ---
 {% assign svc = site.data.servicios | where: "id", page.service_id | first %}
 <article class="service">
-  <div class="service-hero" style="background-image: url('{{ svc.image | relative_url }}')">
+  <div class="service-hero">
+    {% include responsive-img.html base=svc.image alt="" eager=true class="service-hero-img" %}
     <h1>{{ page.title }}</h1>
   </div>
   <p class="lead">{{ svc.summary }}</p>
