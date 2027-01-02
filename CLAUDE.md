@@ -7,9 +7,9 @@ Fuentes de contenido: `../recursos/` (briefing `.docx`, logos `.png`/`.pdf`). Re
 ## Desarrollo
 
 - Ruby 3.3.14 vía rbenv (`.ruby-version`). El Ruby del sistema (2.6) no sirve.
-- `bundle install` y `bundle exec jekyll serve --livereload` → http://127.0.0.1:4000/web/ (por el `baseurl`)
+- `bundle install` y `bundle exec jekyll serve --livereload` → http://127.0.0.1:4000/
 - `_config.yml` **no se recarga en caliente**: reiniciar el servidor tras editarlo.
-- Antes de publicar: Settings → Pages → rama `main`, carpeta `/`. Publicada en https://actionworldcorporateweb.github.io/web/ (`baseurl: "/web"`; si se añade dominio propio, vaciarlo). Usar siempre el filtro `relative_url` en enlaces y assets.
+- Antes de publicar: Settings → Pages → rama `main`, carpeta `/`. Publicada en https://actionworldcorporate.com/ (dominio propio en DonDominio: 4 registros A a GitHub Pages y CNAME de `www`; archivo `CNAME` en la raíz; `baseurl` vacío). Usar siempre el filtro `relative_url` en enlaces y assets.
 
 ## El grupo y sus empresas
 

@@ -1,9 +1,9 @@
 title: ActionWorldCorporate
 description: Soluciones corporativas con impacto global.
 lang: es
-# Sitio de proyecto de GitHub Pages: https://actionworldcorporateweb.github.io/web/
-url: "https://actionworldcorporateweb.github.io"
-baseurl: "/web"
+# GitHub Pages con dominio propio: https://actionworldcorporate.com/
+url: "https://actionworldcorporate.com"
+baseurl: ""
 
 markdown: kramdown
 plugins:
