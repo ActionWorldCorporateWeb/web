@@ -1,0 +1,9 @@
+<div class="grid showcase">
+  {% for d in include.items %}
+  <div class="showcase-item">
+    {% if d.image %}<img class="showcase-mark logo" src="{{ d.image | relative_url }}" alt="{{ d.name }}">{% else %}<div class="showcase-mark" aria-hidden="true">{{ d.mark }}</div>{% endif %}
+    <h3>{{ d.name }}</h3>
+    <p>{{ d.detail }}</p>
+  </div>
+  {% endfor %}
+</div>

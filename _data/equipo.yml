@@ -1,12 +1,27 @@
 # Para añadir a alguien: copiar un bloque. `photo` es opcional (ruta bajo /assets/img/equipo/).
-# Si falta `role` o `phone`, se muestra un marcador de posición.
-- name: Alberto
-  email: alberto@actionworldcorporate.com
-  role:
+# Si falta `role`, `email` o `phone`, simplemente no se muestra.
+- name: Diego López
+  email: diego@actionworldcorporate.com
+  role: CEO de Action World Events
   phone:
   photo:
-- name: Diego
-  email: diego@actionworldcorporate.com
-  role:
+- name: Alberto Díaz
+  email: alberto@actionworldcorporate.com
+  role: CEO de Action World Sports
+  phone:
+  photo:
+- name: Marcos Diego
+  email:
+  role: CEO de Action World Control y Seguridad
+  phone:
+  photo:
+- name: Samuel Ramírez
+  email:
+  role: CEO de Action World Services
+  phone:
+  photo:
+- name: Tamara Olmo
+  email:
+  role: CAO / HR Nacional (Administración y Recursos Humanos) de Action World Corporate
   phone:
   photo:

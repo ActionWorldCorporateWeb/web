@@ -21,6 +21,8 @@ nav:
       - { title: Action World Services, url: /servicios/services/ }
       - { title: Action World Sports, url: /servicios/sports/ }
       - { title: Action World Control y Seguridad, url: /servicios/control-seguridad/ }
+  - { title: Clientes destacados, url: "/#clientes-destacados" }
+  - { title: Management y producción musical, url: "/#management-musical" }
 
 exclude:
   - Gemfile
@@ -30,14 +32,13 @@ exclude:
 
 contact:
   email: contact@actionworldcorporate.com
-  address: Calle Ejemplo, 1, 28000 Madrid
-  phone: "+34 600 000 000"
+  address: Calle Isabel Colbrand, 6, 28050 Madrid
+  phones: ["681901918", "680414619"]
 
 delegations:
-  - { name: Delegación central (Madrid), phone: "+34 600 000 000", email: contact@actionworldcorporate.com }
-  - { name: Delegación sur (Cádiz), phone: "+34 600 000 001", email: sur@example.com }
+  - { name: Delegación central (Madrid), phones: ["681901918", "680414619"], email: contact@actionworldcorporate.com }
 
 social:
-  - { name: Twitter, url: "https://twitter.com/", icon: x }
-  - { name: Facebook, url: "https://facebook.com/", icon: facebook }
-  - { name: Instagram, url: "https://instagram.com/", icon: instagram }
+  - { name: Twitter, url: "https://twitter.com/WotanGroup", icon: x }
+  - { name: Facebook, url: "https://www.facebook.com/Wotangroup", icon: facebook }
+  - { name: Instagram, url: "https://www.instagram.com/WotanGroup", icon: instagram }

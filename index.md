@@ -12,3 +12,13 @@ title: Inicio
     <a class="card" href="{{ '/equipo-humano/' | relative_url }}"><span class="card-num">02</span><h3>Equipo humano</h3><span class="card-link">Saber más →</span></a>
   </div>
 </section>
+
+<section class="team" id="clientes-destacados">
+  <h1>Clientes destacados</h1>
+  {% include destacados.html items=site.data.destacados.clientes %}
+</section>
+
+<section class="team" id="management-musical">
+  <h1>Management y producción musical propia</h1>
+  {% include destacados.html items=site.data.destacados.management %}
+</section>

@@ -3,7 +3,7 @@
     {% for d in site.delegations %}
     <div class="delegation">
       <h4>{{ d.name }}</h4>
-      <p>Teléfono: <a href="tel:{{ d.phone | remove: ' ' }}">{{ d.phone }}</a></p>
+      <p>Teléfono: {% include phones.html phones=d.phones %}</p>
       <p><a href="mailto:{{ d.email }}">{{ d.email }}</a></p>
     </div>
     {% endfor %}

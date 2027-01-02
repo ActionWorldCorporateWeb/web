@@ -15,10 +15,12 @@ permalink: /equipo-humano/
     {% endif %}
     <h3>{{ m.name }}</h3>
     <p class="member-role{% unless m.role %} pending{% endunless %}">{{ m.role | default: "Cargo por definir" }}</p>
+    {% if m.email or m.phone %}
     <ul class="member-contact">
-      <li><a href="mailto:{{ m.email }}">{{ m.email }}</a></li>
-      <li{% unless m.phone %} class="pending"{% endunless %}>{{ m.phone | default: "Teléfono por definir" }}</li>
+      {% if m.email %}<li><a href="mailto:{{ m.email }}">{{ m.email }}</a></li>{% endif %}
+      {% if m.phone %}<li>{{ m.phone }}</li>{% endif %}
     </ul>
+    {% endif %}
   </article>
   {% endfor %}
 </div>

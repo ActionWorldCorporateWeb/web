@@ -6,7 +6,7 @@
         <ul class="info">
           <li><small>Enviar email</small><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
           <li><small>Dirección</small><span>{{ site.contact.address }}</span></li>
-          <li class="info-phone"><small>Teléfono</small><a href="tel:{{ site.contact.phone | remove: ' ' }}">{{ site.contact.phone }}</a></li>
+          <li class="info-phone"><small>Teléfono</small><span>{% include phones.html phones=site.contact.phones %}</span></li>
         </ul>
         {% include social.html %}
       </div>
@@ -18,16 +18,20 @@
       <nav>
         {% for item in site.nav %}
           <div class="dropdown">
+            {% if item.children %}
             <span class="dropdown-title" tabindex="0">{{ item.title }}</span>
             <div class="dropdown-menu">
               {% for child in item.children %}
                 <a href="{{ child.url | relative_url }}"{% if page.url == child.url %} class="active"{% endif %}>{{ child.title }}</a>
               {% endfor %}
             </div>
+            {% else %}
+            <a class="dropdown-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+            {% endif %}
           </div>
         {% endfor %}
       </nav>
-      <a class="phone" href="tel:{{ site.contact.phone | remove: ' ' }}">Atención personalizada <strong>{{ site.contact.phone }}</strong></a>
+      <span class="phone">Atención personalizada <strong>{% include phones.html phones=site.contact.phones %}</strong></span>
     </div>
   </div>
 </header>
