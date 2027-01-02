@@ -1,7 +1,7 @@
 # Bloques de la portada: Clientes destacados y Management y producción musical.
 # `mark` es el monograma que hace de imagen; para usar un logo autorizado, añadir `image` (ruta bajo /assets/img/destacados/).
 clientes:
-  - { name: Federación Española de Veteranos de Fútbol Sala, detail: Fútbol sala, mark: FV }
+  - { name: Federación Española de Leyendas de Fútbol Sala, detail: Fútbol sala, mark: FL }
   - { name: Madrid Club de Fútbol Femenino (MCFF), detail: Liga Moeve · Primera División, mark: MC }
   - { name: UD San Sebastián de los Reyes, detail: Fútbol · 2.ª RFEF, mark: UD }
 management:
